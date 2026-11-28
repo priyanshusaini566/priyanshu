@@ -86,7 +86,7 @@ An ML regression tool that estimates a car's fair market price from its specs an
 <td width="50%" valign="top">
 
 ### 🧠 More in the works
-Currently exploring **agentic AI workflows** — multi-step, tool-using pipelines that go beyond single-shot predictions. Watch this space.
+Currently exploring **agentic AI workflows** — multi-step, tool-using pipelines that go beyond single-shot predictions.
 
 `Agentic AI` `LLMs` `Automation`
 
